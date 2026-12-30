@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>BossPOS</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main>
+  <img class="logo" src="assets/logo.png" alt="" width="72" height="72">
+  <section id="connectbox">
+  <h1>BossPOS</h1>
+  <p class="sub">Your menu, orders and sales stay on this phone. No server, no internet needed.</p>
+    <button class="choice" id="pick-offline" type="button">
+    <b>Start on this phone</b>
+    <span>Add your dishes and bill with no internet. Sales stay on this phone.</span>
+  </button>
+  </section>
+  <p class="foot"><span id="ver"></span></p>
+</main>
+<script src="connect.js"></script>
+<script type="module">import { startTranslating, tr } from "./pos/lib/translate.js"; startTranslating(); window.ocTr = tr;</script>
+</body>
+</html>
